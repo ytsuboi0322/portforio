@@ -124,7 +124,7 @@ MIT ライセンス - 自分のポートフォリオを作成する際に、自�
 ## 🤝 連絡先
 
 - **GitHub**: [@ytsuboi0322](https://github.com/ytsuboi0322)
-- **Email**: ytsuboi0322@example.com
+- **Email**: y.tsuboi0322@gmail.com
 
 ---
 
