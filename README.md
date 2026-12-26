@@ -4,7 +4,7 @@
 
 ## 🌐 ポートフォリオを見る
 
-**https://ytsuboi0322.github.io**
+**https://ytsuboi0322.github.io/portforio/**
 
 ## ✨ 主な特徴
 
@@ -46,8 +46,8 @@
 
 1. リポジトリをクローン:
 ```bash
-git clone https://github.com/ytsuboi0322/ytsuboi0322.github.io.git
-cd ytsuboi0322.github.io
+git clone https://github.com/ytsuboi0322/portforio.git
+cd portforio
 ```
 
 2. ブラウザで `index.html` を開くか、ローカルサーバーを使用:
